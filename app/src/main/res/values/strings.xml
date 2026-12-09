@@ -1,3 +1,10 @@
+<!-- COMMIT 4: chore(res): add string resources for auth and hewan screens -->
 <resources>
     <string name="app_name">TernakKU</string>
+    <string name="login_title">Masuk ke TernakKU</string>
+    <string name="home_title">Katalog Hewan Ternak</string>
+    <string name="tambah_hewan">Tambah Hewan</string>
+    <string name="edit_hewan">Edit Hewan</string>
+    <string name="detail_hewan">Detail Hewan</string>
+    <string name="search_hint">Cari nama atau jenis hewan...</string>
 </resources>
